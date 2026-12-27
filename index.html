@@ -4,9 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>がい数トレイン</title>
-      <meta property="og:title" content="がい数トレイン">
-    <meta property="og:description" content="【４年算数概数】概数にしたり概数の計算をしたりする学習アプリです。">
-    <meta property="og:type" content="website">
     <!-- ファビコン（タイトル左のアイコンと同じクリーム色背景の電車SVGをデータURIで即時指定） -->
     <link id="app-favicon" rel="icon" type="image/svg+xml" sizes="any" href="data:image/svg+xml;charset=utf-8,%3Csvg%20viewBox%3D'0%200%20100%20100'%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'100'%20height%3D'100'%3E%3Crect%20x%3D'4'%20y%3D'4'%20width%3D'92'%20height%3D'92'%20rx%3D'22'%20fill%3D'%23fffbeb'%20stroke%3D'%23fde68a'%20stroke-width%3D'5'%2F%3E%3Ccircle%20cx%3D'28'%20cy%3D'22'%20r%3D'5'%20fill%3D'%23ffffff'%20opacity%3D'0.95'%20stroke%3D'%23fde68a'%20stroke-width%3D'1.2'%2F%3E%3Ccircle%20cx%3D'38'%20cy%3D'16'%20r%3D'6'%20fill%3D'%23ffffff'%20opacity%3D'0.9'%20stroke%3D'%23fde68a'%20stroke-width%3D'1.2'%2F%3E%3Crect%20x%3D'22'%20y%3D'34'%20width%3D'52'%20height%3D'30'%20rx%3D'7'%20fill%3D'%23f97316'%20stroke%3D'%237c2d12'%20stroke-width%3D'3'%2F%3E%3Crect%20x%3D'54'%20y%3D'24'%20width%3D'20'%20height%3D'14'%20rx%3D'4'%20fill%3D'%23dc2626'%20stroke%3D'%237c2d12'%20stroke-width%3D'2.5'%2F%3E%3Crect%20x%3D'57'%20y%3D'38'%20width%3D'12'%20height%3D'11'%20rx%3D'2.5'%20fill%3D'%23e0f2fe'%20stroke%3D'%230c4a6e'%20stroke-width%3D'2'%2F%3E%3Crect%20x%3D'30'%20y%3D'40'%20width%3D'13'%20height%3D'10'%20rx%3D'2.5'%20fill%3D'%23e0f2fe'%20stroke%3D'%230c4a6e'%20stroke-width%3D'2'%2F%3E%3Crect%20x%3D'28'%20y%3D'24'%20width%3D'9'%20height%3D'11'%20rx%3D'2'%20fill%3D'%23334155'%2F%3E%3Cpolygon%20points%3D'74%2C48%2084%2C64%2074%2C64'%20fill%3D'%23facc15'%20stroke%3D'%2378350f'%20stroke-width%3D'2'%2F%3E%3Cline%20x1%3D'16'%20y1%3D'74'%20x2%3D'86'%20y2%3D'74'%20stroke%3D'%23475569'%20stroke-width%3D'4'%20stroke-linecap%3D'round'%2F%3E%3Ccircle%20cx%3D'33'%20cy%3D'67'%20r%3D'7.5'%20fill%3D'%23334155'%20stroke%3D'%23f8fafc'%20stroke-width%3D'2.5'%2F%3E%3Ccircle%20cx%3D'52'%20cy%3D'67'%20r%3D'7.5'%20fill%3D'%23334155'%20stroke%3D'%23f8fafc'%20stroke-width%3D'2.5'%2F%3E%3Ccircle%20cx%3D'68'%20cy%3D'67'%20r%3D'6.5'%20fill%3D'%23334155'%20stroke%3D'%23f8fafc'%20stroke-width%3D'2.5'%2F%3E%3C%2Fsvg%3E">
     <link id="app-shortcut-icon" rel="shortcut icon" type="image/svg+xml" href="data:image/svg+xml;charset=utf-8,%3Csvg%20viewBox%3D'0%200%20100%20100'%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'100'%20height%3D'100'%3E%3Crect%20x%3D'4'%20y%3D'4'%20width%3D'92'%20height%3D'92'%20rx%3D'22'%20fill%3D'%23fffbeb'%20stroke%3D'%23fde68a'%20stroke-width%3D'5'%2F%3E%3Ccircle%20cx%3D'28'%20cy%3D'22'%20r%3D'5'%20fill%3D'%23ffffff'%20opacity%3D'0.95'%20stroke%3D'%23fde68a'%20stroke-width%3D'1.2'%2F%3E%3Ccircle%20cx%3D'38'%20cy%3D'16'%20r%3D'6'%20fill%3D'%23ffffff'%20opacity%3D'0.9'%20stroke%3D'%23fde68a'%20stroke-width%3D'1.2'%2F%3E%3Crect%20x%3D'22'%20y%3D'34'%20width%3D'52'%20height%3D'30'%20rx%3D'7'%20fill%3D'%23f97316'%20stroke%3D'%237c2d12'%20stroke-width%3D'3'%2F%3E%3Crect%20x%3D'54'%20y%3D'24'%20width%3D'20'%20height%3D'14'%20rx%3D'4'%20fill%3D'%23dc2626'%20stroke%3D'%237c2d12'%20stroke-width%3D'2.5'%2F%3E%3Crect%20x%3D'57'%20y%3D'38'%20width%3D'12'%20height%3D'11'%20rx%3D'2.5'%20fill%3D'%23e0f2fe'%20stroke%3D'%230c4a6e'%20stroke-width%3D'2'%2F%3E%3Crect%20x%3D'30'%20y%3D'40'%20width%3D'13'%20height%3D'10'%20rx%3D'2.5'%20fill%3D'%23e0f2fe'%20stroke%3D'%230c4a6e'%20stroke-width%3D'2'%2F%3E%3Crect%20x%3D'28'%20y%3D'24'%20width%3D'9'%20height%3D'11'%20rx%3D'2'%20fill%3D'%23334155'%2F%3E%3Cpolygon%20points%3D'74%2C48%2084%2C64%2074%2C64'%20fill%3D'%23facc15'%20stroke%3D'%2378350f'%20stroke-width%3D'2'%2F%3E%3Cline%20x1%3D'16'%20y1%3D'74'%20x2%3D'86'%20y2%3D'74'%20stroke%3D'%23475569'%20stroke-width%3D'4'%20stroke-linecap%3D'round'%2F%3E%3Ccircle%20cx%3D'33'%20cy%3D'67'%20r%3D'7.5'%20fill%3D'%23334155'%20stroke%3D'%23f8fafc'%20stroke-width%3D'2.5'%2F%3E%3Ccircle%20cx%3D'52'%20cy%3D'67'%20r%3D'7.5'%20fill%3D'%23334155'%20stroke%3D'%23f8fafc'%20stroke-width%3D'2.5'%2F%3E%3Ccircle%20cx%3D'68'%20cy%3D'67'%20r%3D'6.5'%20fill%3D'%23334155'%20stroke%3D'%23f8fafc'%20stroke-width%3D'2.5'%2F%3E%3C%2Fsvg%3E">
@@ -763,9 +760,22 @@
                         <span id="cs-ans" class="text-rose-600">?</span>
                     </div>
 
-                    <!-- 四捨五入の桁グリッド本体（赤○より前面 z-10） -->
-                    <div id="rounding-stage" class="relative z-10 flex items-center justify-center flex-1 min-h-[115px]">
-                        <!-- JSで renderDigitGridHTML / renderCalcExpressionHTML を描画 -->
+                    <!-- 四捨五入の桁グリッド本体（○を問題領域内だけに収め、下のバッジと重ならないようにする） -->
+                    <div class="relative flex-1 w-full flex items-center justify-center min-h-[115px]">
+                        <div id="rounding-stage" class="relative z-10 flex items-center justify-center w-full h-full">
+                            <!-- JSで renderDigitGridHTML / renderCalcExpressionHTML を描画 -->
+                        </div>
+
+                        <!-- 正解時の大きな赤○オーバーレイ（数字の背面・半透明で数字を隠さない） -->
+                        <div id="my-red-maru" class="hidden absolute inset-0 flex items-center justify-center pointer-events-none z-0">
+                            <svg id="my-red-maru-svg" viewBox="0 0 340 340" class="h-[92%] w-auto aspect-square max-w-[300px] max-h-[300px] overflow-visible">
+                                <circle id="my-red-maru-circle" cx="170" cy="170" r="152" fill="none" stroke="#ef4444" stroke-opacity="0.34" stroke-width="15" stroke-linecap="round" class="red-maru-path" />
+                            </svg>
+                            <div id="my-maru-label" class="hidden"></div>
+                        </div>
+
+                        <!-- 通信対戦モード互換用（大きな★は飛行アニメーション専用とし、ここには残さない） -->
+                        <div id="my-winner-star" class="hidden absolute inset-0 items-center justify-center pointer-events-none z-[15]"></div>
                     </div>
 
                     <!-- 下部エリア：案内メッセージ＆ボタン（計算問題の概数完成後は右下に筆算枠を並べる） -->
@@ -805,22 +815,6 @@
 
                         <!-- 右下：概数が完成したときに表示する筆算枠 -->
                         <div id="calc-hissan-box" class="hidden flex-shrink-0"></div>
-                    </div>
-
-                    <!-- 正解時の大きな赤○オーバーレイ（数字の背面・半透明で数字を隠さない） -->
-                    <div id="my-red-maru" class="hidden absolute inset-0 flex items-center justify-center pointer-events-none z-0">
-                        <svg width="360" height="360" viewBox="0 0 340 340" class="overflow-visible">
-                            <circle id="my-red-maru-circle" cx="170" cy="170" r="152" fill="none" stroke="#ef4444" stroke-opacity="0.34" stroke-width="15" stroke-linecap="round" class="red-maru-path" />
-                        </svg>
-                        <div id="my-maru-label" class="hidden"></div>
-                    </div>
-
-                    <!-- 通信対戦モード：自分が先に正解したときに赤○の中央へ表示する大きな赤★ -->
-                    <div id="my-winner-star" class="hidden absolute inset-0 flex items-center justify-center pointer-events-none z-[15]">
-                        <svg width="360" height="360" viewBox="0 0 340 340" class="overflow-visible drop-shadow-lg">
-                            <polygon points="170,26 207.0,119.0 307.0,125.5 229.9,189.5 254.6,286.5 170,233 85.4,286.5 110.1,189.5 33.0,125.5 133.0,119.0" fill="#ffffff" stroke="#ffffff" stroke-width="22" stroke-linejoin="round"/>
-                            <polygon points="170,26 207.0,119.0 307.0,125.5 229.9,189.5 254.6,286.5 170,233 85.4,286.5 110.1,189.5 33.0,125.5 133.0,119.0" fill="#ef4444" stroke="none"/>
-                        </svg>
                     </div>
 
                     <!-- れんしゅうコース：スタート待ち画面（ボタンを押すまで問題とタイマーを待機） -->
@@ -903,18 +897,13 @@
                         </div>
                         <!-- 相手クリア時の緑○オーバーレイ（数字の背面・半透明） -->
                         <div id="opp-mini-maru" class="hidden absolute inset-0 flex items-center justify-center pointer-events-none z-0">
-                            <svg width="210" height="210" viewBox="0 0 340 340" class="overflow-visible">
+                            <svg id="opp-mini-maru-svg" width="210" height="210" viewBox="0 0 340 340" class="overflow-visible">
                                 <circle id="opp-mini-maru-circle" cx="170" cy="170" r="146" fill="none" stroke="#10b981" stroke-opacity="0.38" stroke-width="18" stroke-linecap="round" class="red-maru-path" />
                             </svg>
                         </div>
 
-                        <!-- 通信対戦モード：相手が先に正解したときに緑○の中央へ表示する大きな緑★ -->
-                        <div id="opp-winner-star" class="hidden absolute inset-0 flex items-center justify-center pointer-events-none z-[15]">
-                            <svg width="210" height="210" viewBox="0 0 340 340" class="overflow-visible drop-shadow-md">
-                                <polygon points="170,32 205.3,121.5 301.2,127.4 227.1,188.5 251.1,281.6 170,230 88.9,281.6 112.9,188.5 38.8,127.4 134.7,121.5" fill="#ffffff" stroke="#ffffff" stroke-width="22" stroke-linejoin="round"/>
-                                <polygon points="170,32 205.3,121.5 301.2,127.4 227.1,188.5 251.1,281.6 170,230 88.9,281.6 112.9,188.5 38.8,127.4 134.7,121.5" fill="#10b981" stroke="none"/>
-                            </svg>
-                        </div>
+                        <!-- 通信対戦モード互換用（大きな★は飛行アニメーション専用とし、ここには残さない） -->
+                        <div id="opp-winner-star" class="hidden absolute inset-0 items-center justify-center pointer-events-none z-[15]"></div>
                     </div>
 
                     <!-- 下部ステータスバー：現在の手順＆進捗・かち数 -->
@@ -2691,6 +2680,14 @@
                 inputDisp.textContent = inputBuffer + (inputHasMan ? '万' : '');
             }
 
+            // ボタンや底面入力枠がないときは余白行をたたみ、下の案内バッジを底辺側へ下げて○や★との重なりを防ぐ
+            const hasVisibleAction = isDir || showBottomInput;
+            const actionRow = document.getElementById('board-action-row');
+            if (actionRow) {
+                actionRow.classList.toggle('hidden', !hasVisibleAction);
+                actionRow.classList.toggle('flex', hasVisibleAction);
+            }
+
             // 斜線の上の繰り上がり入力枠を直接更新（再描画点滅を回避）
             const inlineCarryBox = document.getElementById('inline-carry-box');
             const inlineCarryVal = document.getElementById('inline-carry-value');
@@ -3357,7 +3354,10 @@
                 unwatch: null,
                 cpuTimer: null,
                 advanceTimer: null,
-                cpuMirrorState: null
+                cpuMirrorState: null,
+                starAnimToken: 0,
+                starAnimPromise: Promise.resolve(),
+                pendingStarRole: null
             };
         }
 
@@ -3648,7 +3648,8 @@
                 oppCircle.setAttribute('stroke-width', oppWonFirst ? '20' : '18');
             }
             if (oppStar) {
-                oppStar.classList.toggle('hidden', !oppWonFirst);
+                // 勝者の大きな★は飛行後に消すため、固定の★は常に非表示にする
+                oppStar.classList.add('hidden');
             }
 
             if (oppState && typeof oppState.errSeq === 'number' && oppState.errSeq > (battleState.lastOppErrSeq || 0)) {
@@ -3841,12 +3842,14 @@
         }
 
         function updateBattleStarsUI() {
-            const myStars = '★'.repeat(battleState.myWins) + '☆'.repeat(Math.max(0, 5 - battleState.myWins));
-            const oppStars = '★'.repeat(battleState.oppWins) + '☆'.repeat(Math.max(0, 5 - battleState.oppWins));
+            const shownMyWins = Math.max(0, battleState.myWins - (battleState.pendingStarRole === 'me' ? 1 : 0));
+            const shownOppWins = Math.max(0, battleState.oppWins - (battleState.pendingStarRole === 'opp' ? 1 : 0));
+            const myStars = '★'.repeat(shownMyWins) + '☆'.repeat(Math.max(0, 5 - shownMyWins));
+            const oppStars = '★'.repeat(shownOppWins) + '☆'.repeat(Math.max(0, 5 - shownOppWins));
             document.getElementById('hud-round').textContent = Math.min(5, battleState.roundIdx + 1);
             document.getElementById('hud-my-stars').textContent = myStars;
             document.getElementById('opp-stars').textContent = oppStars;
-            document.getElementById('opp-win-count').textContent = `${battleState.oppWins} 勝`;
+            document.getElementById('opp-win-count').textContent = `${shownOppWins} 勝`;
         }
 
         function renderOpponentMonitor(badgeText, pct, noteText) {
@@ -4074,8 +4077,8 @@
             battleState.mySolvedAt = null;
             battleState.lastOppErrSeq = 0;
 
-            updateBattleStarsUI();
             resetWinnerStarsUI();
+            updateBattleStarsUI();
             loadProblem(battleState.problems[roundIdx]);
 
             if (battleState.isCpu) {
@@ -4139,6 +4142,11 @@
         }
 
         function resetWinnerStarsUI() {
+            // 実行中の★飛行アニメーションを安全に中断する
+            battleState.starAnimToken = (battleState.starAnimToken || 0) + 1;
+            battleState.pendingStarRole = null;
+            battleState.starAnimPromise = Promise.resolve();
+
             const myStar = document.getElementById('my-winner-star');
             const oppStar = document.getElementById('opp-winner-star');
             const myCircle = document.getElementById('my-red-maru-circle');
@@ -4163,24 +4171,20 @@
             }
             if (flyingStar) {
                 flyingStar.classList.add('hidden');
+                flyingStar.style.transition = 'none';
+                flyingStar.style.transform = 'none';
+                flyingStar.style.opacity = '0';
             }
         }
 
-        function showWinnerStarOnBoard(iWon) {
+        function showWinnerCircleOnBoard(iWon) {
             const maruEl = document.getElementById(iWon ? 'my-red-maru' : 'opp-mini-maru');
             const circleEl = document.getElementById(iWon ? 'my-red-maru-circle' : 'opp-mini-maru-circle');
-            const starEl = document.getElementById(iWon ? 'my-winner-star' : 'opp-winner-star');
 
             if (maruEl) maruEl.classList.remove('hidden');
             if (circleEl) {
                 circleEl.setAttribute('stroke-opacity', '0.92');
                 circleEl.setAttribute('stroke-width', '20');
-            }
-            if (starEl) {
-                starEl.classList.remove('hidden');
-                starEl.classList.remove('pop-anim');
-                void starEl.offsetWidth;
-                starEl.classList.add('pop-anim');
             }
         }
 
@@ -4197,9 +4201,11 @@
                 battleState.oppWins++;
                 renderOpponentMonitor('クリア！', 100, '相手が先にといたよ！ゆっくり解いてね');
             }
+            // ★がバッジに到着してから表示を増やすため、飛行中は増分を保留する
+            battleState.pendingStarRole = iWon ? 'me' : 'opp';
             updateBattleStarsUI();
-            showWinnerStarOnBoard(iWon);
-            playStarAbsorb(iWon);
+            showWinnerCircleOnBoard(iWon);
+            battleState.starAnimPromise = playStarAbsorb(iWon);
         }
 
         function scheduleAdvanceBattleRound(rIdx) {
@@ -4209,11 +4215,18 @@
             clearAutoCheckTimer();
             isBusy = true;
 
-            // 2人ともクリアしたタイミングで案内を切り替えて余韻を残してから次へ進む
-            setMessage(rIdx >= 4 ? '2人ともクリア！ 結果発表へいくよ！' : '2人ともクリア！ つぎの問題へいくよ！', 'emerald');
+            // 2人ともクリアしたタイミングも、同じ赤いバッジで案内を表示する
+            setMessage(rIdx >= 4 ? '2人ともクリア！ 結果発表へいくよ！' : '2人ともクリア！ つぎの問題へいくよ！', 'solidRed');
 
-            battleState.advanceTimer = setTimeout(() => {
-                battleState.advanceTimer = null;
+            const waitAnim = battleState.starAnimPromise || Promise.resolve();
+            const minDelay = new Promise(resolve => {
+                battleState.advanceTimer = setTimeout(() => {
+                    battleState.advanceTimer = null;
+                    resolve();
+                }, 1500);
+            });
+
+            Promise.all([minDelay, waitAnim]).then(() => {
                 if (appMode !== 'battle' || battleState.roundIdx !== rIdx) return;
                 const nextIdx = rIdx + 1;
                 if (nextIdx >= 5) {
@@ -4221,7 +4234,7 @@
                 } else {
                     loadBattleRound(nextIdx);
                 }
-            }, 1500);
+            });
         }
 
         /* ==========================================================================
@@ -5435,49 +5448,71 @@
             const stageEl = document.getElementById('game-stage');
             const star = document.getElementById('flying-winner-star');
             const poly = document.getElementById('flying-star-polygon');
-            const sourceEl = document.getElementById(iWon ? 'my-red-maru' : 'opp-mini-maru');
+            const sourceEl = document.getElementById(iWon ? 'my-red-maru-svg' : 'opp-mini-maru-svg')
+                || document.getElementById(iWon ? 'my-red-maru' : 'opp-mini-maru');
             const targetEl = document.getElementById(iWon ? 'hud-my-stars' : 'opp-stars');
-            if (!stageEl || !star || !poly || !sourceEl || !targetEl) return;
+            if (!stageEl || !star || !poly || !sourceEl || !targetEl) {
+                battleState.pendingStarRole = null;
+                updateBattleStarsUI();
+                return;
+            }
 
+            const token = (battleState.starAnimToken = (battleState.starAnimToken || 0) + 1);
             poly.setAttribute('fill', iWon ? '#ef4444' : '#10b981');
 
-            // #game-stage（1280x720基準）の座標系に変換して正確な位置・サイズで飛ばす
+            // レイアウト反映後に #game-stage（1280x720基準）の座標系へ変換する
+            void stageEl.offsetWidth;
             const stageRect = stageEl.getBoundingClientRect();
             const scaleX = stageRect.width / 1280;
             const scaleY = stageRect.height / 720;
             const srcRect = sourceEl.getBoundingClientRect();
             const dstRect = targetEl.getBoundingClientRect();
 
-            const startX = (srcRect.left - stageRect.left + srcRect.width / 2) / scaleX;
-            const startY = (srcRect.top - stageRect.top + srcRect.height / 2) / scaleY;
-            const startSize = iWon ? 360 : 210;
-            const endX = (dstRect.left - stageRect.left + dstRect.width / 2) / scaleX;
-            const endY = (dstRect.top - stageRect.top + dstRect.height / 2) / scaleY;
+            const startSize = iWon ? 260 : 160;
+            const startCenterX = (srcRect.left - stageRect.left + srcRect.width / 2) / scaleX;
+            const startCenterY = (srcRect.top - stageRect.top + srcRect.height / 2) / scaleY;
+            const endCenterX = (dstRect.left - stageRect.left + dstRect.width / 2) / scaleX;
+            const endCenterY = (dstRect.top - stageRect.top + dstRect.height / 2) / scaleY;
+
+            const dx = endCenterX - startCenterX;
+            const dy = endCenterY - startCenterY;
 
             star.style.width = `${startSize}px`;
             star.style.height = `${startSize}px`;
-            star.style.left = `${startX - startSize / 2}px`;
-            star.style.top = `${startY - startSize / 2}px`;
+            star.style.left = `${startCenterX - startSize / 2}px`;
+            star.style.top = `${startCenterY - startSize / 2}px`;
+            star.style.transformOrigin = 'center center';
             star.style.transition = 'none';
-            star.style.transform = 'scale(1) rotate(0deg)';
-            star.style.opacity = '1';
+            star.style.transform = 'translate(0px, 0px) scale(0.2) rotate(-25deg)';
+            star.style.opacity = '0';
             star.classList.remove('hidden');
             void star.offsetWidth;
 
-            await sleep(40);
-            star.style.transition = 'transform 0.28s ease-out';
-            star.style.transform = 'scale(1.06)';
-            await sleep(300);
+            // 1段階目：○の中央に大きな★がドンッと出現
+            await sleep(30);
+            if (token !== battleState.starAnimToken || appMode !== 'battle') return;
+            star.style.transition = 'transform 0.38s cubic-bezier(0.22, 1.25, 0.36, 1), opacity 0.25s ease-out';
+            star.style.transform = 'translate(0px, 0px) scale(1) rotate(0deg)';
+            star.style.opacity = '1';
 
-            star.style.transition = 'all 0.55s cubic-bezier(0.22, 1, 0.36, 1)';
-            star.style.left = `${endX - 24}px`;
-            star.style.top = `${endY - 24}px`;
-            star.style.width = '48px';
-            star.style.height = '48px';
-            star.style.transform = 'scale(0.45) rotate(180deg)';
-            star.style.opacity = '0.2';
+            await sleep(500);
+            if (token !== battleState.starAnimToken || appMode !== 'battle') return;
+
+            // 2段階目：画面上の★バッジへ向かって回転・縮小しながら移動して消える
+            star.style.transition = 'transform 0.58s cubic-bezier(0.32, 0, 0.2, 1), opacity 0.52s ease-in';
+            star.style.transform = `translate(${dx}px, ${dy}px) scale(0.08) rotate(360deg)`;
+            star.style.opacity = '0.15';
+
             await sleep(580);
+            if (token !== battleState.starAnimToken || appMode !== 'battle') return;
+
             star.classList.add('hidden');
+            star.style.transition = 'none';
+            star.style.transform = 'none';
+            star.style.opacity = '0';
+
+            battleState.pendingStarRole = null;
+            updateBattleStarsUI();
             playSound('coin');
         }
 
@@ -5487,6 +5522,8 @@
                 clearTimeout(battleState.advanceTimer);
                 battleState.advanceTimer = null;
             }
+            battleState.pendingStarRole = null;
+            updateBattleStarsUI();
             const headline = document.getElementById('br-headline');
             if (battleState.myWins > battleState.oppWins) {
                 playSound('fanfare');
